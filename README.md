@@ -1,121 +1,85 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:06B6D4&height=200&section=header&text=YESH%20KUMAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%20%26%20Data%20Science&descSize=16&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C6FF&height=220&section=header&text=Yesh%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20Computer%20Science%20Undergraduate&descSize=18&descAlignY=60&descColor=EAF4FF" width="100%" alt="Yesh Kumar banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hello+World!+I'm+Yesh+Kumar;B.Tech+Computer+Science+Engineering;Learning+Full+Stack+Development;Exploring+Python+%26+Data+Science" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2575FC&center=true&vCenter=true&width=620&lines=Building+clean+and+functional+web+apps;Learning+Full-Stack+Development;Exploring+Data+Science+with+Python" alt="Typing animation" />
 
 <br/>
 
-<a href="https://github.com/yeshkumar99">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://github.com/yeshkumar99?tab=repositories">
-<img src="https://img.shields.io/badge/My-Projects-0891B2?style=for-the-badge&logo=github" />
-</a>
+<a href="https://www.linkedin.com/in/yeshkumar23/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:yesh52547@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/yeshkumar99"><img src="https://img.shields.io/badge/GitHub-6A11CB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
-
----
-
-## 👨‍💻 About Me
-
-Hi! I'm **Yesh Kumar**, a Computer Science Engineering student passionate about technology and software development.
-
-- 🎓 B.Tech CSE — Subharti University, Meerut
-- 🌐 Interested in Full Stack Web Development
-- 🐍 Learning Python and Data Science
-- 💡 Enjoy building projects and learning new technologies
-- 🎯 Goal: Become a skilled Software Developer
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,java,python,nodejs,git,github,vscode&theme=dark" />
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-<table>
-<tr>
-<td width="50%">
-
-### 🌐 Web Development
-
-- HTML & CSS
-- JavaScript
-- Node.js
-- Responsive Web Design
-
-</td>
-<td width="50%">
-
-### 📊 Python & Data Science
-
-- Python Programming
-- Data Analysis
-- Data Science Fundamentals
-- Learning Through Projects
-
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 Featured Project
-
-<div align="center">
-
-<a href="https://github.com/yeshkumar99/project-0.1">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=yeshkumar99&repo=project-0.1&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=yeshkumar99&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yeshkumar99&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=yeshkumar99&theme=tokyonight&hide_border=true" />
+## <img src="https://img.shields.io/badge/-About%20Me-6A11CB?style=flat-square" />
 
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/yeshkumar99">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=yeshkumar99&label=PROFILE%20VIEWS&color=0891b2&style=flat" />
+I'm a B.Tech Computer Science student (2023–2027) at Swami Vivekanand Subharti University, Meerut. I enjoy turning ideas into clean, working web applications, and I'm building my skills in full-stack development and data analysis with Python.
 
 <br/>
 
-**Keep Learning. Keep Building. Keep Growing.**
+## <img src="https://img.shields.io/badge/-Tech%20Stack-2575FC?style=flat-square" />
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,pandas,numpy,git,github" alt="Tech stack icons" />
 
 </div>
+
+<br/>
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
+<br/>
+
+## <img src="https://img.shields.io/badge/-What%20I'm%20Working%20On-00B8D9?style=flat-square" />
+
+| Project | Description | Stack | Status |
+|:---|:---|:---|:---:|
+| **Real-Time Chat App** | WhatsApp-style messenger with live messaging | Node.js, JavaScript | ![In progress](https://img.shields.io/badge/-In%20progress-F5A623?style=flat-square) |
+
+<sub>More projects will be added here as I complete them.</sub>
+
+<br/>
+
+## <img src="https://img.shields.io/badge/-Certifications-FF6B9D?style=flat-square" />
+
+- **Data Science**: CodeWithHarry
+- **Python**: CodeWithHarry
+
+<br/>
+
+## <img src="https://img.shields.io/badge/-GitHub%20Stats-27AE60?style=flat-square" />
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=yeshkumar99&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yeshkumar99&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=yeshkumar99&theme=radical&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+<br/>
+
+## <img src="https://img.shields.io/badge/-Let's%20Connect-EA4335?style=flat-square" />
+
+I'm open to internships, learning opportunities and collaboration on web projects.
+
+**Email:** [yesh52547@gmail.com](mailto:yesh52547@gmail.com)
+**LinkedIn:** [linkedin.com/in/yeshkumar23](https://www.linkedin.com/in/yeshkumar23/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:2575FC,100:6A11CB&height=110&section=footer" width="100%" alt="footer" />
