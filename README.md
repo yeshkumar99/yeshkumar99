@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C6FF&height=220&section=header&text=Yesh%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20Computer%20Science%20Undergraduate&descSize=18&descAlignY=60&descColor=EAF4FF" width="100%" alt="Yesh Kumar banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,45:302B63,100:7B2FF7&height=230&section=header&text=Yesh%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20Computer%20Science%20Undergraduate&descSize=18&descAlignY=60&descColor=C9D6FF" width="100%" alt="Yesh Kumar banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2575FC&center=true&vCenter=true&width=620&lines=Building+clean+and+functional+web+apps;Learning+Full-Stack+Development;Exploring+Data+Science+with+Python" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Building+clean+and+functional+web+apps;Learning+Full-Stack+Development;Exploring+Data+Science+with+Python" alt="Typing animation" />
 
 <br/>
 
@@ -82,4 +82,4 @@ I'm open to internships, learning opportunities and collaboration on web project
 **Email:** [yesh52547@gmail.com](mailto:yesh52547@gmail.com)
 **LinkedIn:** [linkedin.com/in/yeshkumar23](https://www.linkedin.com/in/yeshkumar23/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:2575FC,100:6A11CB&height=110&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,55:302B63,100:0F0C29&height=110&section=footer" width="100%" alt="footer" />
